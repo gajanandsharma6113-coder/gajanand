@@ -38,7 +38,10 @@ export const fleet = [
     type: "Premium MPV",
     capacity: "7 Seater",
     features: ["AC", "Music System", "Spacious", "Premium Comfort"],
-    pricePerKm: 14,
+    pricePerKm: 16,
+    tourPricePerKm: 16,
+    oldRoutePrice: 5000,
+    newRoutePrice: 5500,
     image: "https://images.unsplash.com/photo-1748215210950-536c6621629a"
   },
   {
@@ -47,7 +50,10 @@ export const fleet = [
     type: "Luxury SUV",
     capacity: "7 Seater",
     features: ["AC", "Hybrid", "Premium Interior", "Advanced Safety"],
-    pricePerKm: 16,
+    pricePerKm: 17,
+    tourPricePerKm: 17,
+    oldRoutePrice: 5500,
+    newRoutePrice: 6000,
     image: "https://images.unsplash.com/photo-1748215210939-ad8b6c8c086d"
   },
   {
@@ -57,6 +63,9 @@ export const fleet = [
     capacity: "7 Seater",
     features: ["AC", "Music System", "Fuel Efficient", "Spacious"],
     pricePerKm: 12,
+    tourPricePerKm: 13,
+    oldRoutePrice: 3900,
+    newRoutePrice: 4400,
     image: "https://images.pexels.com/photos/15509461/pexels-photo-15509461.jpeg"
   },
   {
@@ -66,6 +75,9 @@ export const fleet = [
     capacity: "4 Seater",
     features: ["AC", "Music System", "Fuel Efficient", "Comfortable"],
     pricePerKm: 10,
+    tourPricePerKm: 10,
+    oldRoutePrice: 3000,
+    newRoutePrice: 3500,
     image: "https://images.unsplash.com/photo-1623869675781-80aa31012a5a"
   }
 ];
@@ -142,13 +154,49 @@ export const routes = [
     to: "Delhi",
     distance: "280 km",
     duration: "5-6 hours",
-    basePrice: 3500
+    oldRoute: {
+      name: "Old Route (NH 48)",
+      distance: "280 km",
+      pricing: [
+        { vehicle: "Dzire", price: 3000 },
+        { vehicle: "Ertiga", price: 3900 },
+        { vehicle: "Innova Crysta", price: 5000 }
+      ]
+    },
+    newRoute: {
+      name: "New Route (Delhi-Mumbai Expressway)",
+      distance: "250 km",
+      duration: "4-5 hours",
+      pricing: [
+        { vehicle: "Dzire", price: 3500 },
+        { vehicle: "Ertiga", price: 4400 },
+        { vehicle: "Innova Crysta", price: 5500 }
+      ]
+    }
   },
   {
     from: "Delhi",
     to: "Jaipur",
     distance: "280 km",
     duration: "5-6 hours",
-    basePrice: 3500
+    oldRoute: {
+      name: "Old Route (NH 48)",
+      distance: "280 km",
+      pricing: [
+        { vehicle: "Dzire", price: 3000 },
+        { vehicle: "Ertiga", price: 3900 },
+        { vehicle: "Innova Crysta", price: 5000 }
+      ]
+    },
+    newRoute: {
+      name: "New Route (Delhi-Mumbai Expressway)",
+      distance: "250 km",
+      duration: "4-5 hours",
+      pricing: [
+        { vehicle: "Dzire", price: 3500 },
+        { vehicle: "Ertiga", price: 4400 },
+        { vehicle: "Innova Crysta", price: 5500 }
+      ]
+    }
   }
 ];

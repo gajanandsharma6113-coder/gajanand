@@ -58,6 +58,19 @@ export const Fleet = () => {
                   ))}
                 </div>
 
+                {/* Pricing Info */}
+                <div className="bg-orange-50 rounded-lg p-3 mb-4 text-sm">
+                  <p className="text-gray-700 font-semibold mb-1">One-Way Pricing:</p>
+                  <div className="flex justify-between text-xs text-gray-600">
+                    <span>Old Route:</span>
+                    <span className="font-bold text-orange-600">₹{car.oldRoutePrice}</span>
+                  </div>
+                  <div className="flex justify-between text-xs text-gray-600">
+                    <span>Expressway:</span>
+                    <span className="font-bold text-orange-600">₹{car.newRoutePrice}</span>
+                  </div>
+                </div>
+
                 <button className="w-full bg-gradient-to-r from-orange-500 to-red-500 text-white py-3 rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all">
                   Book Now
                 </button>
