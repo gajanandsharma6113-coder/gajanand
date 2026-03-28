@@ -115,7 +115,8 @@ export const tourPackages = [
     name: "Udaipur Tour",
     duration: "2-3 Days",
     places: ["City Palace", "Lake Pichola", "Jag Mandir", "Fateh Sagar Lake", "Sajjangarh"],
-    price: 12000,
+    price: null,
+    priceText: "Tours available at minimum price",
     image: "https://images.unsplash.com/photo-1706961121527-4017856774c7",
     description: "Experience the romance of the City of Lakes"
   }

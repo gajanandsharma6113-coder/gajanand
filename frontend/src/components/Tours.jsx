@@ -68,14 +68,26 @@ export const Tours = () => {
                 </div>
 
                 <div className="flex items-center justify-between pt-4 border-t border-gray-100">
-                  <div className="flex items-center gap-1">
-                    <IndianRupee className="w-5 h-5 text-orange-600" />
-                    <span className="text-2xl font-bold text-gray-900">{tour.price}</span>
-                  </div>
-                  <button className="flex items-center gap-2 bg-gradient-to-r from-orange-500 to-red-500 text-white px-4 py-2 rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all">
-                    Book
-                    <ArrowRight className="w-4 h-4" />
-                  </button>
+                  {tour.price ? (
+                    <>
+                      <div className="flex items-center gap-1">
+                        <IndianRupee className="w-5 h-5 text-orange-600" />
+                        <span className="text-2xl font-bold text-gray-900">{tour.price}</span>
+                      </div>
+                      <button className="flex items-center gap-2 bg-gradient-to-r from-orange-500 to-red-500 text-white px-4 py-2 rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all">
+                        Book
+                        <ArrowRight className="w-4 h-4" />
+                      </button>
+                    </>
+                  ) : (
+                    <div className="w-full">
+                      <p className="text-sm text-gray-600 font-medium mb-2">{tour.priceText}</p>
+                      <button className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-orange-500 to-red-500 text-white px-4 py-2 rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all">
+                        Get Quote
+                        <ArrowRight className="w-4 h-4" />
+                      </button>
+                    </div>
+                  )}
                 </div>
               </div>
             </div>
