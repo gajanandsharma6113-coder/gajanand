@@ -3,7 +3,7 @@
 export const businessInfo = {
   name: "Garima Travels",
   phone: "9351787878",
-  email: "info@garimatravels.com",
+  email: "gajanandsharma6113@gmail.com",
   address: "Jaipur, Rajasthan, India"
 };
 
